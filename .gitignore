@@ -1,0 +1,12 @@
+# Ignora a pasta .idea em qualquer nível do projeto
+**/.idea/
+
+# Ignora qualquer arquivo .iml em qualquer subpasta
+**/*.iml
+
+# Ignora pastas de saída de compilação do IntelliJ
+**/out/
+
+# Ignora arquivos de sistema do Windows que podem vazar via WSL
+Thumbs.db
+.DS_Store
